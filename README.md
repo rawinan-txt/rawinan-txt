@@ -53,34 +53,34 @@ I'm looking for an internship for June to July 2027. I'm interested in business 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Student Life Manager</h3>
+      <h3>CondoScope</h3>
       <sub>Individual project</sub>
-      <p>A web app for university students to manage their schedule, finances, study plans and GPA in one place. It runs in the browser and saves data locally.</p>
-      <p><strong>Built with:</strong> HTML, CSS, JavaScript</p>
-      <a href="https://github.com/rawinan-txt/student-life-manager">Repository</a> &nbsp;·&nbsp; <a href="https://rawinan-txt.github.io/student-life-manager/">Live demo</a>
+      <p>A condo search website on mock data. You pick a unit by clicking it on a 3D model of the building, then see its price, floor plan and interior images. 5 mock projects, 1,846 units.</p>
+      <p><strong>Built with:</strong> React, TypeScript, Three.js, Cloudflare Workers, D1</p>
+      <a href="https://github.com/rawinan-txt/condoscope">Repository</a> &nbsp;·&nbsp; <a href="https://rawinan-txt.github.io/condoscope/">Live demo</a>
     </td>
+    <td width="50%" valign="top">
+      <h3>QYNTRA</h3>
+      <sub>Individual project</sub>
+      <p>A personal research workbench for testing trading rules on historical gold prices: backtests with costs, overfitting checks and a candle-by-candle replay with a simulated account. Historical data only, no real money.</p>
+      <p><strong>Built with:</strong> Python, FastAPI, pandas, React, TypeScript</p>
+      <a href="https://github.com/rawinan-txt/QYNTRA">Repository</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>CondoFlow</h3>
       <sub>Team project of six · Database & Data Analytics Engineer</sub>
       <p>A clickable prototype of a condominium management system with four user roles. I worked on the data models, the reports and audit log, and the parcel module.</p>
       <p><strong>Built with:</strong> React, TypeScript, Vite, Recharts</p>
-      <a href="https://github.com/rawinan-txt/CondoFlow">Repository</a>
+      <a href="https://github.com/rawinan-txt/CondoFlow">Repository</a> &nbsp;·&nbsp; <a href="https://aoojunhappyman.github.io/CondoFlow/">Live demo</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Starbucks Database Systems</h3>
       <sub>Team project of five · ITDS 221</sub>
       <p>A relational database design for beverage ordering, inventory and a rewards membership: business rules, ER/EER diagrams, a 3NF schema and a data dictionary.</p>
       <p><strong>Focus:</strong> Database design, business analysis</p>
       <a href="https://github.com/rawinan-txt/Starbucks-Database-Systems">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Personal Portfolio</h3>
-      <sub>Individual project</sub>
-      <p>My portfolio site with project details, skills and contact links. Plain HTML, CSS and JavaScript, with light and dark themes.</p>
-      <p><strong>Built with:</strong> HTML, CSS, JavaScript</p>
-      <a href="https://github.com/rawinan-txt/Rawinan-portfolio2">Repository</a> &nbsp;·&nbsp; <a href="https://rawinan-txt.github.io/Rawinan-portfolio2/">Visit site</a>
     </td>
   </tr>
 </table>
