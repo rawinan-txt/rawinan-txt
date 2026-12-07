@@ -38,12 +38,13 @@ I'm looking for an internship for June to July 2027. I'm interested in business 
 ## `tech_stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,mysql,git,github,vscode,figma&theme=dark" alt="Python, Java, JavaScript, HTML, CSS, MySQL, Git, GitHub, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,nodejs,express,mysql,git,github,vscode,figma&theme=dark" alt="Python, Java, JavaScript, HTML, CSS, Node.js, Express, MySQL, Git, GitHub, VS Code, Figma" />
 </p>
 
 | Area | What I use |
 | --- | --- |
 | Programming | Python, Java, JavaScript, HTML, CSS, SQL |
+| Backend | Node.js, Express |
 | Database | MySQL, ER/EER modelling, relational design, normalization (3NF) |
 | Analysis | Business process analysis, business rules, applied statistics |
 | Tools | Git, GitHub, VS Code, Figma, AI tools |
@@ -89,7 +90,6 @@ I'm looking for an internship for June to July 2027. I'm interested in business 
 
 - Software testing: writing test cases and bug reports for my own projects
 - SQL and relational database design
-- Backend basics with Node.js and Express
 
 ## `github_analytics`
 
