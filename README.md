@@ -61,21 +61,14 @@ I'm looking for an internship for June to July 2027. I'm interested in business 
       <a href="https://github.com/rawinan-txt/condoscope">Repository</a> &nbsp;·&nbsp; <a href="https://rawinan-txt.github.io/condoscope/">Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>NexTrend</h3>
-      <sub>Individual project</sub>
-      <p>A Thai-language dashboard of what people in Thailand are searching for. It ranks about 190 products, services and interests by Google search interest over 5 years, and its data updates itself every day.</p>
-      <p><strong>Built with:</strong> Python, DuckDB, Streamlit, Plotly, GitHub Actions</p>
-      <a href="https://nextrend-5fvspfjofja4kaexhdznl4.streamlit.app/">Live dashboard</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>QYNTRA</h3>
       <sub>Individual project</sub>
       <p>A personal research workbench for testing trading rules on historical gold prices: backtests with costs, overfitting checks and a candle-by-candle replay with a simulated account. Historical data only, no real money.</p>
       <p><strong>Built with:</strong> Python, FastAPI, pandas, React, TypeScript</p>
       <a href="https://github.com/rawinan-txt/QYNTRA">Repository</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>CondoFlow</h3>
       <sub>Team project of six · Database & Data Analytics Engineer</sub>
@@ -83,8 +76,6 @@ I'm looking for an internship for June to July 2027. I'm interested in business 
       <p><strong>Built with:</strong> React, TypeScript, Vite, Recharts</p>
       <a href="https://github.com/rawinan-txt/CondoFlow">Repository</a> &nbsp;·&nbsp; <a href="https://aoojunhappyman.github.io/CondoFlow/">Live demo</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Student Life Manager</h3>
       <sub>Individual project</sub>
@@ -92,12 +83,21 @@ I'm looking for an internship for June to July 2027. I'm interested in business 
       <p><strong>Built with:</strong> HTML, CSS, JavaScript</p>
       <a href="https://github.com/rawinan-txt/student-life-manager">Repository</a> &nbsp;·&nbsp; <a href="https://rawinan-txt.github.io/student-life-manager/">Live demo</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Starbucks Database Systems</h3>
       <sub>Team project of five · ITDS 221</sub>
       <p>A relational database design for beverage ordering, inventory and a rewards membership: business rules, ER/EER diagrams, a 3NF schema and a data dictionary.</p>
       <p><strong>Focus:</strong> Database design, business analysis</p>
       <a href="https://github.com/rawinan-txt/Starbucks-Database-Systems">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>NexTrend</h3>
+      <sub>Individual project · In progress</sub>
+      <p>A Thai-language dashboard of what people in Thailand are searching for. It ranks about 190 products, services and interests by Google search interest over 5 years, and its data updates itself every day.</p>
+      <p><strong>Built with:</strong> Python, DuckDB, Streamlit, Plotly, GitHub Actions</p>
+      <a href="https://nextrend-5fvspfjofja4kaexhdznl4.streamlit.app/">Live dashboard</a>
     </td>
   </tr>
 </table>
