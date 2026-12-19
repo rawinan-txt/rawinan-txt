@@ -22,7 +22,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Open%20to%20internship-May%20to%20June%202027-16A34A?style=flat-square" alt="Open to internship, May to June 2027" />
+  <img src="https://img.shields.io/badge/Open%20to%20internship-June%20to%20July%202027-16A34A?style=flat-square" alt="Open to internship, June to July 2027" />
 </p>
 
 </div>
